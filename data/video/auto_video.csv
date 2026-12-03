@@ -1,0 +1,19 @@
+video,session,swing,raw,fps,takeaway_ms,top_ms,impact_ms,back_ms,down_ms,ratio,sync_r,shape_lag_ms,warnings,method,analysed
+data/video/2026-11-11_ApproachWedge_01/swing_01.mov,2026-11-11_ApproachWedge_01,1,,240.0,304.1,1599.0,2095.0,1294.9,495.9,2.6110,0.8315,-182.3,,auto-1 (2026-11-12),2026-11-12 22:23
+data/video/2026-11-11_ApproachWedge_02/swing_01.mov,2026-11-11_ApproachWedge_02,1,,240.0,67.2,1486.5,1922.8,1419.3,436.3,3.2529,0.9061,-355.6,"the clip starts less than ~150 ms before takeaway, so the still address reference is short",auto-1 (2026-11-12),2026-11-12 22:23
+data/video/2026-11-11_ApproachWedge_03/swing_01.mov,2026-11-11_ApproachWedge_03,1,,240.0,839.7,2097.8,2528.3,1258.2,430.5,2.9229,0.8737,284.4,weak impact signal (the clubhead's sweep barely stands out),auto-1 (2026-11-12),2026-11-12 22:23
+data/video/2026-11-11_ApproachWedge_03/swing_02.mov,2026-11-11_ApproachWedge_03,2,,240.0,701.5,2007.6,2432.9,1306.1,425.3,3.0711,0.9403,167.1,weak impact signal (the clubhead's sweep barely stands out),auto-1 (2026-11-12),2026-11-12 22:23
+data/video/2026-11-11_ApproachWedge_03/swing_03.mov,2026-11-11_ApproachWedge_03,3,,240.0,1729.5,3051.2,3463.3,1321.7,412.1,3.2074,0.7971,1164.2,another part of the clip matches the sensor almost as well: check the sync,auto-1 (2026-11-12),2026-11-12 22:24
+data/video/2026-11-11_ApproachWedge_03/swing_04.mov,2026-11-11_ApproachWedge_03,4,,240.0,1408.6,2754.6,3152.3,1346.0,397.7,3.3847,0.8299,907.5,weak impact signal (the clubhead's sweep barely stands out),auto-1 (2026-11-12),2026-11-12 22:24
+data/video/2026-11-11_ApproachWedge_04/swing_01.mov,2026-11-11_ApproachWedge_04,1,,240.0,986.5,2351.1,2779.6,1364.6,428.4,3.1850,0.8998,484.6,another part of the clip matches the sensor almost as well: check the sync,auto-1 (2026-11-12),2026-11-12 22:24
+data/video/2026-11-11_ApproachWedge_04/swing_02.mov,2026-11-11_ApproachWedge_04,2,,240.0,46.1,1465.1,1860.0,1419.0,394.9,3.5930,0.6770,-414.2,"the clip starts less than ~150 ms before takeaway, so the still address reference is short",auto-1 (2026-11-12),2026-11-12 22:24
+data/video/2026-11-11_ApproachWedge_04/swing_03.mov,2026-11-11_ApproachWedge_04,3,,240.0,346.0,1620.8,2036.2,1274.8,415.4,3.0692,0.8240,-186.7,,auto-1 (2026-11-12),2026-11-12 22:25
+data/video/2026-11-11_ApproachWedge_04/swing_04.mov,2026-11-11_ApproachWedge_04,4,,240.0,365.3,1720.6,2182.0,1355.4,461.4,2.9374,0.7335,-75.8,weak impact signal (the clubhead's sweep barely stands out),auto-1 (2026-11-12),2026-11-12 22:25
+data/video/2026-11-12_ApproachWedge_01/swing_01.mov,2026-11-12_ApproachWedge_01,1,,240.0,2173.1,3544.6,3976.3,1371.5,431.7,3.1772,0.9747,1732.5,,auto-1 (2026-11-12),2026-11-12 22:25
+data/video/2026-11-12_ApproachWedge_01/swing_02.mov,2026-11-12_ApproachWedge_01,2,,240.0,2945.1,4314.7,4772.2,1369.6,457.5,2.9939,0.9563,2527.3,,auto-1 (2026-11-12),2026-11-12 22:26
+data/video/2026-11-12_ApproachWedge_01/swing_03.mov,2026-11-12_ApproachWedge_01,3,,240.0,2822.9,4157.1,4582.8,1334.2,425.7,3.1339,0.5465,2401.9,,auto-1 (2026-11-12),2026-11-12 22:26
+data/video/2026-11-12_ApproachWedge_01/swing_04.mov,2026-11-12_ApproachWedge_01,4,,240.0,1425.1,2794.6,3263.6,1369.5,469.0,2.9201,0.9517,1009.6,,auto-1 (2026-11-12),2026-11-12 22:26
+data/video/2026-11-12_ApproachWedge_02/swing_01.mov,2026-11-12_ApproachWedge_02,1,,240.0,3108.5,4398.4,4829.1,1289.9,430.7,2.9949,0.9483,2607.9,,auto-1 (2026-11-12),2026-11-12 22:26
+data/video/2026-11-12_raw/RawStream1.mov,,1,Raw 8,240.0,7499.7,8885.5,9384.4,1385.8,498.9,2.7779,0.9459,1340.4,weak impact signal (the clubhead's sweep barely stands out),auto-1 (2026-11-12),2026-11-12 22:27
+data/video/2026-11-12_raw/RawStream2.mov,,1,Raw 10,240.0,1997.5,3442.6,3871.2,1445.1,428.5,3.3721,0.9476,-7221.3,,auto-1 (2026-11-12),2026-11-12 22:27
+data/video/2026-11-12_raw/RawStream3.mov,,1,Raw 12,240.0,570.3,2121.2,2542.7,1550.8,421.6,3.6787,0.9282,-7017.1,,auto-1 (2026-11-12),2026-11-12 22:27

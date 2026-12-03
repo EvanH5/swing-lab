@@ -1,0 +1,4 @@
+swing,time,club,notes,profile_file,cfg_dlpf,cfg_trigger_dps,cfg_start_dps,cfg_bin_ms,gyro_bias_dps_x,gyro_bias_dps_y,gyro_bias_dps_z,address_accel_g_x,address_accel_g_y,address_accel_g_z,peak_rate_dps,max_abs_gyro_dps_x,max_abs_gyro_dps_y,max_abs_gyro_dps_z,gyro_clip_samples,accel_peak_g,accel_clip_samples,accel_first_clip_ms_before_peak,i2c_read_failures,timing_overruns,tempo_start_ms,tempo_top_ms,tempo_peak_ms,backswing_ms,downswing_ms,tempo_ratio
+1,2026-11-08T09:55:55.741,Approach Wedge,,swing_01.csv,1,600,20,5,-1.646,1.037,-0.610,-0.067,0.695,0.944,1489,894,1244,945,0,27.7,184,121,0,0,720,1760,2250,1040,490,2.12
+2,2026-11-08T09:56:26.492,Approach Wedge,,swing_02.csv,1,600,20,5,-0.793,1.098,-0.244,-0.079,0.693,0.946,1665,1075,1365,938,0,27.7,203,132,0,0,730,1775,2245,1045,470,2.22
+3,2026-11-08T09:56:50.384,Approach Wedge,,swing_03.csv,1,600,20,5,-1.463,1.037,-1.341,-0.069,0.694,0.947,1662,1048,1355,989,0,27.7,207,130,0,0,465,1780,2250,1315,470,2.80

@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_10",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "remote: S dry runs (synthetic swing through the board's whole pipeline, sensor not used)",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-26T14:58:57.816",
+  "end": "2026-11-26T14:59:33.588",
+  "who_am_i": null,
+  "counts": {
+    "swings": 2,
+    "static_tests": 0,
+    "tempo_found": 2
+  }
+}

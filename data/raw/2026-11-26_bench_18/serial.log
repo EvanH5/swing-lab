@@ -1,0 +1,2 @@
+2026-11-26T22:55:51.432 >> h
+2026-11-26T22:55:51.535 # swing_lab_v2 0.5.8 commands: h=help  a=arm / cancel (like the button)  i=sensor init  t=self-test  s=store a test swing  l=list stored swings  b=battery  f=flash init  c=LED colour test  x=sensor self-test  n/N=still test 20 s / 5 min  k/K=accel calibration show / run  z=sleep now (the button wakes it)  S=dry run (a synthetic swing through the whole pipeline)

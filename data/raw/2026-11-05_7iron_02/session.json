@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-05_7iron_02",
+  "club": "7iron",
+  "clubs": [
+    "7iron"
+  ],
+  "notes": "Plug Test",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-05T21:37:33.622",
+  "end": "2026-11-05T21:37:48.467",
+  "who_am_i": "0x68",
+  "counts": {
+    "swings": 0,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

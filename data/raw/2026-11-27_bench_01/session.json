@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-27_bench_01",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "Bench test 9, sensor reset recovery (sketch 0.5.8): hand swings with hits into the hand. Fetched from flash over BLE (board swings 14-17); the USB logger (bench_18) lost the port at 22:59.",
+  "source": "ble",
+  "port": "GPP Club",
+  "start": "2026-11-27T08:52:26.943",
+  "end": "2026-11-27T08:53:04.801",
+  "who_am_i": null,
+  "counts": {
+    "swings": 4,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

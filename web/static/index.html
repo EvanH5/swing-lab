@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#163a2b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Swing Lab">
+<title>Swing Lab</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/logo.svg">
+<script>try { var t = localStorage.getItem("swinglab_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body data-mode="player">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="Swing Lab, Today">
+      <svg class="mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 3v18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M8.9 3.4 19 7.4 8.9 11.4Z" fill="currentColor"/></svg>
+      <span class="wordmark">Swing Lab</span>
+    </a>
+    <nav class="topnav nav-player" aria-label="Player">
+      <a href="#/" data-nav="today">Today</a>
+      <a href="#/swings" data-nav="swings">Swings</a>
+      <a href="#/progress" data-nav="progress">Progress</a>
+      <a href="#/compare" data-nav="compare">Compare</a>
+    </nav>
+    <span class="spacer"></span>
+    <a class="live-pill rec-dot" href="#/" hidden title="Recording: open the live view"><i aria-hidden="true"></i>Recording</a>
+    <a class="lab-switch" href="#/lab/record" data-switch>Lab</a>
+    <a class="gear" href="#/settings" data-nav="settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M21.2 12h-2.4M5.2 12H2.8M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7M18.5 18.5l-1.7-1.7M7.2 7.2 5.5 5.5"/><circle cx="12" cy="12" r="6.6"/></svg></a>
+    <nav class="topnav nav-lab" aria-label="Lab">
+      <a href="#/lab/record" data-nav="record">Record</a>
+      <a href="#/lab/import" data-nav="import">Import video</a>
+      <a href="#/lab/video" data-nav="video">Video vs sensor</a>
+      <a href="#/lab/raw" data-nav="raw">Raw captures</a>
+      <a href="#/lab/sessions" data-nav="sessions">Sessions</a>
+      <a href="#/lab/health" data-nav="health">Sensor health</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1"><p class="muted pad">Loading…</p></main>
+<nav class="tabbar" aria-label="Sections">
+  <a href="#/" data-nav="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5v17M8.8 4l9 3.6-9 3.6Z"/></svg><span>Today</span><i class="rec-dot" hidden></i></a>
+  <a href="#/swings" data-nav="swings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Swings</span></a>
+  <a href="#/progress" data-nav="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M5 15l4.5-4.5 3.5 3L19 7"/></svg><span>Progress</span></a>
+  <a href="#/lab/record" data-nav="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3M7.5 15h9"/></svg><span>Lab</span></a>
+</nav>
+<script src="/camera.js"></script>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

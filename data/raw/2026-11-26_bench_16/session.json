@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_16",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "Bench test 9 (sketch 0.5.6): hand swings, breadboard taped to a book; table smack for impact on some. D0 button joint re-soldered before this session",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-26T22:28:37.746",
+  "end": "2026-11-26T22:36:08.110",
+  "who_am_i": null,
+  "counts": {
+    "swings": 4,
+    "static_tests": 0,
+    "tempo_found": 3
+  }
+}

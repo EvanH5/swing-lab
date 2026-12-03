@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-11_ApproachWedge_04",
+  "club": "Approach Wedge",
+  "clubs": [
+    "Approach Wedge"
+  ],
+  "notes": "",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-11T17:18:02.467",
+  "end": "2026-11-11T17:25:29.861",
+  "who_am_i": null,
+  "counts": {
+    "swings": 4,
+    "static_tests": 1,
+    "tempo_found": 4
+  }
+}

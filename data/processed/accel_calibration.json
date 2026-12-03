@@ -1,0 +1,263 @@
+{
+  "model": "corrected_g = (raw_g - offset) / scale, per axis",
+  "fit_on": [
+    "2026-10-27_bench_01",
+    "2026-10-27_bench_02",
+    "2026-10-27_bench_04",
+    "2026-10-27_bench_07",
+    "2026-10-27_bench_08"
+  ],
+  "offset_g": {
+    "x": 0.0104,
+    "y": 0.0107,
+    "z": 0.1573
+  },
+  "scale": {
+    "x": 0.9993,
+    "y": 1.0024,
+    "z": 1.0058
+  },
+  "full_model_9param": {
+    "note": "corrected = M (raw - offset), M symmetric",
+    "offset_g": [
+      0.0126,
+      0.0088,
+      0.1566
+    ],
+    "M": [
+      [
+        1.00011,
+        0.0121,
+        0.00059
+      ],
+      [
+        0.0121,
+        0.99717,
+        -0.005
+      ],
+      [
+        0.00059,
+        -0.005,
+        0.99456
+      ]
+    ]
+  },
+  "per_static": [
+    {
+      "session": "2026-10-26_7iron_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1479,
+      "corrected_mag_g": 1.0284,
+      "z_offset_implied_g": 0.1955
+    },
+    {
+      "session": "2026-10-27_7iron_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1348,
+      "corrected_mag_g": 1.0179,
+      "z_offset_implied_g": 0.1819
+    },
+    {
+      "session": "2026-10-27_Wedge_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1338,
+      "corrected_mag_g": 1.017,
+      "z_offset_implied_g": 0.1806
+    },
+    {
+      "session": "2026-10-27_bench_01",
+      "test": 1,
+      "position": "+z",
+      "raw_mag_g": 1.1542,
+      "corrected_mag_g": 0.9909,
+      "z_offset_implied_g": 0.1482
+    },
+    {
+      "session": "2026-10-27_bench_02",
+      "test": 1,
+      "position": "-z",
+      "raw_mag_g": 0.8651,
+      "corrected_mag_g": 1.0165,
+      "z_offset_implied_g": 0.1407
+    },
+    {
+      "session": "2026-10-27_bench_04",
+      "test": 1,
+      "position": "+y",
+      "raw_mag_g": 1.0378,
+      "corrected_mag_g": 1.0008,
+      "z_offset_implied_g": null
+    },
+    {
+      "session": "2026-10-27_bench_04",
+      "test": 2,
+      "position": "-y",
+      "raw_mag_g": 1.0053,
+      "corrected_mag_g": 1.0024,
+      "z_offset_implied_g": null
+    },
+    {
+      "session": "2026-10-27_bench_04",
+      "test": 3,
+      "position": "-x",
+      "raw_mag_g": 0.9864,
+      "corrected_mag_g": 0.9952,
+      "z_offset_implied_g": null
+    },
+    {
+      "session": "2026-10-27_bench_04",
+      "test": 4,
+      "position": "+x",
+      "raw_mag_g": 1.0293,
+      "corrected_mag_g": 1.0033,
+      "z_offset_implied_g": null
+    },
+    {
+      "session": "2026-10-27_bench_07",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.0933,
+      "corrected_mag_g": 1.0041,
+      "z_offset_implied_g": 0.1651
+    },
+    {
+      "session": "2026-10-27_bench_07",
+      "test": 2,
+      "position": "",
+      "raw_mag_g": 1.0509,
+      "corrected_mag_g": 1.001,
+      "z_offset_implied_g": 0.1605
+    },
+    {
+      "session": "2026-10-27_bench_07",
+      "test": 3,
+      "position": "",
+      "raw_mag_g": 0.9183,
+      "corrected_mag_g": 1.0008,
+      "z_offset_implied_g": 0.156
+    },
+    {
+      "session": "2026-10-27_bench_07",
+      "test": 4,
+      "position": "",
+      "raw_mag_g": 0.8478,
+      "corrected_mag_g": 0.9945,
+      "z_offset_implied_g": 0.1632
+    },
+    {
+      "session": "2026-10-27_bench_07",
+      "test": 5,
+      "position": "",
+      "raw_mag_g": 0.9387,
+      "corrected_mag_g": 0.9974,
+      "z_offset_implied_g": 0.1644
+    },
+    {
+      "session": "2026-10-27_bench_07",
+      "test": 6,
+      "position": "",
+      "raw_mag_g": 0.8727,
+      "corrected_mag_g": 0.9885,
+      "z_offset_implied_g": 0.171
+    },
+    {
+      "session": "2026-10-27_bench_08",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1683,
+      "corrected_mag_g": 1.0057,
+      "z_offset_implied_g": 0.163
+    },
+    {
+      "session": "2026-10-27_bench_08",
+      "test": 2,
+      "position": "",
+      "raw_mag_g": 0.8479,
+      "corrected_mag_g": 0.9984,
+      "z_offset_implied_g": 0.159
+    },
+    {
+      "session": "2026-10-28_7iron_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1674,
+      "corrected_mag_g": 1.0214,
+      "z_offset_implied_g": 0.1826
+    },
+    {
+      "session": "2026-10-28_approachwedge_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1543,
+      "corrected_mag_g": 1.0172,
+      "z_offset_implied_g": 0.1799
+    },
+    {
+      "session": "2026-11-01_ApproachWedge_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1523,
+      "corrected_mag_g": 1.0207,
+      "z_offset_implied_g": 0.1857
+    },
+    {
+      "session": "2026-11-01_ApproachWedge_02",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.0772,
+      "corrected_mag_g": 0.9362,
+      "z_offset_implied_g": 0.0815
+    },
+    {
+      "session": "2026-11-01_ApproachWedge_05",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.191,
+      "corrected_mag_g": 1.0508,
+      "z_offset_implied_g": 0.2221
+    },
+    {
+      "session": "2026-11-03_ApproachWedge_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1604,
+      "corrected_mag_g": 1.0211,
+      "z_offset_implied_g": 0.1841
+    },
+    {
+      "session": "2026-11-08_AppproachWedge_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1739,
+      "corrected_mag_g": 1.0375,
+      "z_offset_implied_g": 0.2066
+    },
+    {
+      "session": "2026-11-08_ApproachWedge_02",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1794,
+      "corrected_mag_g": 1.0419,
+      "z_offset_implied_g": 0.2122
+    },
+    {
+      "session": "2026-11-11_ApproachWedge_01",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1782,
+      "corrected_mag_g": 1.0385,
+      "z_offset_implied_g": 0.2065
+    },
+    {
+      "session": "2026-11-11_ApproachWedge_04",
+      "test": 1,
+      "position": "",
+      "raw_mag_g": 1.1926,
+      "corrected_mag_g": 1.0534,
+      "z_offset_implied_g": 0.2261
+    }
+  ]
+}

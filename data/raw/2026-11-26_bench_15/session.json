@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_15",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "Bench tests 8 and 9 (sketch 0.5.6): button, LED codes, hand swings with the breadboard taped to a book, table tap for impact",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-26T21:43:16.054",
+  "end": "2026-11-26T22:05:30.944",
+  "who_am_i": null,
+  "counts": {
+    "swings": 0,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

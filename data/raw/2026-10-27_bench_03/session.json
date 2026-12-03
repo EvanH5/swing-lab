@@ -1,0 +1,18 @@
+{
+  "name": "2026-10-27_bench_03",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "accel calibration, 6-position",
+  "source": "live",
+  "port": "/dev/cu.usbmodem24101",
+  "start": "2026-10-27T22:30:39.092",
+  "end": "2026-10-27T22:33:16.574",
+  "who_am_i": "0x68",
+  "counts": {
+    "swings": 0,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

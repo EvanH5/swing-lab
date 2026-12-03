@@ -1,0 +1,4 @@
+raw,video,fps,takeaway_ms,top_ms,impact_ms,method,picked_by,date,notes
+Raw 8,data/video/2026-11-12_raw/RawStream1.mov,240,7498,8884,9366,"face-on daylight, real ms from frame timestamps (240 fps slow-mo exported 4x, ~30% of frames dropped); takeaway = clubhead tracked 2 px (head_track_takeaway.py); top = clubhead furthest back (sky_top.py); impact = largest pixel change at the address spot",Claude (automatic),2026-11-12,
+Raw 10,data/video/2026-11-12_raw/RawStream2.mov,240,1990,3425,3875,same as above,Claude (automatic),2026-11-12,top ±25 ms: clubhead leaves the frame at the top (midpoint of leaving and coming back)
+Raw 12,data/video/2026-11-12_raw/RawStream3.mov,240,575,2098,2547,same as above,Claude (automatic),2026-11-12,

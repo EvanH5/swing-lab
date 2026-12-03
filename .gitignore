@@ -1,0 +1,14 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.venv/
+build/
+*.hex
+*.elf
+*.bin
+.dart_tool/
+app/swing_lab_app/build/
+app/swing_lab_app/android/
+app/swing_lab_app/ios/
+app/swing_lab_app/pubspec.lock

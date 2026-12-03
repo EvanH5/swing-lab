@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_06",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "accel cal 6-position",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-26T12:15:14.296",
+  "end": "2026-11-26T12:19:16.308",
+  "who_am_i": null,
+  "counts": {
+    "swings": 0,
+    "static_tests": 6,
+    "tempo_found": 0
+  }
+}

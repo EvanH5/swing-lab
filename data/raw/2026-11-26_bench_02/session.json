@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_02",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "v2.0 bench test 4: still test, 5 min, breadboard flat on the desk, nobody typing, USB power, sketch 0.3.3 (warm start: board powered for hours). Repeat of bench_01, which had typing on the desk.",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-26T10:46:37.649",
+  "end": null,
+  "who_am_i": null,
+  "counts": {
+    "swings": 0,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

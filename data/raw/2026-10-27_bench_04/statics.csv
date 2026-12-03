@@ -1,0 +1,5 @@
+test,time,windows_file,samples,gyro_mean_dps_x,gyro_mean_dps_y,gyro_mean_dps_z,gyro_noise_std_dps_x,gyro_noise_std_dps_y,gyro_noise_std_dps_z,accel_mean_g_x,accel_mean_g_y,accel_mean_g_z,accel_noise_std_mg_x,accel_noise_std_mg_y,accel_noise_std_mg_z
+1,2026-10-27T22:35:11.055,static_01.csv,10000,-2.237,0.719,-1.348,0.080,0.089,0.084,0.007,1.011,0.234,2.81,2.61,5.84
+2,2026-10-27T22:37:25.304,static_02.csv,10000,-2.101,0.540,-2.234,0.094,0.095,0.310,0.006,-0.994,0.150,7.39,2.64,4.45
+3,2026-10-27T22:38:58.712,static_03.csv,10000,-2.117,0.645,-0.875,0.106,0.104,0.610,-0.982,0.003,0.093,3.70,2.69,4.52
+4,2026-10-27T22:42:12.645,static_04.csv,10000,-2.148,0.877,0.010,0.238,0.314,0.225,1.012,0.046,0.182,3.35,3.15,6.85

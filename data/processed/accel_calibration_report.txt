@@ -1,0 +1,58 @@
+Models
+  sixpos     offset +0.0150 / +0.0085 / +0.1445 g, scale 0.9970 / 1.0025 / 1.0095
+  diag_train offset +0.0150 / +0.0105 / +0.1445 g, scale 0.9983 / 1.0045 / 1.0096
+  diag       offset +0.0104 / +0.0107 / +0.1573 g, scale 0.9993 / 1.0024 / 1.0058
+  full       offset +0.0126 / +0.0088 / +0.1566 g, scale 0.9999 / 1.0028 / 1.0055, cross xy/xz/yz +0.0121 / +0.0006 / -0.0050
+
+|g| per static test (raw, then each model). * = run used to fit diag_train
+  session                 t  pos    raw     sixpos diag_train       diag       full
+  2026-10-26_7iron_01     1       1.148      1.037      1.037      1.028      1.037
+  2026-10-27_7iron_01     1       1.135      1.026      1.026      1.018      1.027
+  2026-10-27_Wedge_01     1       1.134      1.025      1.026      1.017      1.026
+ *2026-10-27_bench_01     1   +z  1.154      1.000      1.000      0.991      0.992
+ *2026-10-27_bench_02     1   -z  0.865      1.000      1.000      1.017      1.016
+ *2026-10-27_bench_04     1   +y  1.038      1.004      1.000      1.001      1.002
+ *2026-10-27_bench_04     2   -y  1.005      1.000      1.000      1.002      1.000
+ *2026-10-27_bench_04     3   -x  0.986      1.001      1.000      0.995      0.997
+ *2026-10-27_bench_04     4   +x  1.029      1.001      1.000      1.003      1.002
+  2026-10-27_bench_07     1       1.093      1.016      1.014      1.004      0.999
+  2026-10-27_bench_07     2       1.051      1.011      1.010      1.001      1.004
+  2026-10-27_bench_07     3       0.918      0.996      0.994      1.001      0.999
+  2026-10-27_bench_07     4       0.848      0.979      0.979      0.994      0.992
+  2026-10-27_bench_07     5       0.939      0.992      0.992      0.997      1.001
+  2026-10-27_bench_07     6       0.873      0.974      0.973      0.989      0.994
+  2026-10-27_bench_08     1       1.168      1.015      1.015      1.006      1.007
+  2026-10-27_bench_08     2       0.848      0.982      0.982      0.998      0.997
+
+Error | |g| - 1 |  (max / rms, g)
+  bench_07 holdout (random angles)   raw 0.152/0.101  sixpos 0.026/0.016  diag_train 0.027/0.016  diag 0.011/0.006  full 0.008/0.005
+  bench_08 holdout (after unplug)    raw 0.168/0.160  sixpos 0.018/0.017  diag_train 0.018/0.017  diag 0.006/0.004  full 0.007/0.005
+  all bench                          raw 0.168/0.106  sixpos 0.026/0.012  diag_train 0.027/0.012  diag 0.017/0.007  full 0.016/0.006
+  on-club statics                    raw 0.148/0.139  sixpos 0.037/0.030  diag_train 0.037/0.030  diag 0.028/0.022  full 0.037/0.031
+
+Z offset from +Z/-Z pairs (shows the power-up shift)
+  bench_01 + bench_02  offset +0.1445 g, scale 1.0095
+  bench_08 t1 + t2     offset +0.1615 g, scale 1.0055
+
+Z offset implied by |g| = 1 per static (diag X/Y + Z scale kept)
+  2026-10-26_7iron_01    t1  +0.1955 g
+  2026-10-27_7iron_01    t1  +0.1819 g
+  2026-10-27_Wedge_01    t1  +0.1806 g
+  2026-10-27_bench_01    t1  +0.1482 g
+  2026-10-27_bench_02    t1  +0.1407 g
+  2026-10-27_bench_07    t1  +0.1651 g
+  2026-10-27_bench_07    t2  +0.1605 g
+  2026-10-27_bench_07    t3  +0.1560 g
+  2026-10-27_bench_07    t4  +0.1632 g
+  2026-10-27_bench_07    t5  +0.1644 g
+  2026-10-27_bench_07    t6  +0.1710 g
+  2026-10-27_bench_08    t1  +0.1630 g
+  2026-10-27_bench_08    t2  +0.1590 g
+
+Gyro bias across all statics (°/s): min / max per axis
+  x: -2.534 / -2.045  (spread 0.49)
+  y: +0.540 / +0.989  (spread 0.45)
+  z: -2.234 / +1.448  (spread 3.68)
+
+Final (diag, all bench): offset +0.0104 / +0.0107 / +0.1573 g, scale 0.9993 / 1.0024 / 1.0058
+Wrote data/processed/accel_calibration.json

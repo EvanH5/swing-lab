@@ -1,0 +1,1 @@
+three.js r187 (npm three@0.187.0), MIT licence (LICENSE). Files: build/three.module.js, build/three.core.js, examples/jsm/controls/OrbitControls.js (its import of 'three' changed to './three.module.js'). Tarball sha512 checked against the npm registry on 2026-11-23. Loaded only by replay/replay3d.js, never from a CDN.

@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-03_ApproachWedge_06",
+  "club": "Approach Wedge",
+  "clubs": [
+    "Approach Wedge"
+  ],
+  "notes": "Step 6 Health Check",
+  "source": "live",
+  "port": "/dev/cu.usbmodem1101",
+  "start": "2026-11-03T17:40:14.816",
+  "end": null,
+  "who_am_i": null,
+  "counts": {
+    "swings": 0,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

@@ -1,0 +1,3 @@
+swing,time,club,notes,profile_file,cfg_dlpf,cfg_trigger_dps,cfg_start_dps,cfg_bin_ms,gyro_bias_dps_x,gyro_bias_dps_y,gyro_bias_dps_z,address_accel_g_x,address_accel_g_y,address_accel_g_z,peak_rate_dps,max_abs_gyro_dps_x,max_abs_gyro_dps_y,max_abs_gyro_dps_z,gyro_clip_samples,accel_peak_g,accel_clip_samples,accel_first_clip_ms_before_peak,i2c_read_failures,timing_overruns,tempo_start_ms,tempo_top_ms,tempo_peak_ms,backswing_ms,downswing_ms,tempo_ratio
+1,2026-11-08T09:59:02.737,7iron,,swing_01.csv,1,600,20,5,-1.341,1.159,-0.305,-0.074,0.697,0.944,1742,1226,868,1083,0,27.7,219,114,0,0,540,1860,2245,1320,385,3.43
+2,2026-11-08T10:00:19.512,7iron,,swing_02.csv,1,600,20,5,-1.402,0.671,-0.549,-0.110,0.686,0.950,1772,1194,1492,1142,0,27.7,212,118,0,0,590,1800,2250,1210,450,2.69

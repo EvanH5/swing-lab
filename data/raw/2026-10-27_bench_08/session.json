@@ -1,0 +1,18 @@
+{
+  "name": "2026-10-27_bench_08",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "accel temp check, cold start, +Z then -Z",
+  "source": "live",
+  "port": "/dev/cu.usbmodem24101",
+  "start": "2026-10-27T23:07:33.585",
+  "end": "2026-10-27T23:08:35.158",
+  "who_am_i": "0x68",
+  "counts": {
+    "swings": 0,
+    "static_tests": 2,
+    "tempo_found": 0
+  }
+}

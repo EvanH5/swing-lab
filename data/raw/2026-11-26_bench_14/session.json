@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_14",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "Bench test 11: Bluetooth, real radio (board on USB power). Stored swings: id 1 = synthetic test record (s), ids 2-7 = dry runs (S), none real",
+  "source": "ble",
+  "port": "GPP Club",
+  "start": "2026-11-26T21:41:47.571",
+  "end": "2026-11-26T21:42:27.817",
+  "who_am_i": null,
+  "counts": {
+    "swings": 7,
+    "static_tests": 0,
+    "tempo_found": 6
+  }
+}

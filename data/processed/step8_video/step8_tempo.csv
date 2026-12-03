@@ -1,0 +1,4 @@
+video,raw,v_takeaway_ms,v_top_ms,v_impact_ms,v_back,v_down,v_ratio,s_takeaway_ms,s_top_ms,s_peak_ms,s_back,s_down,s_ratio,offset_takeaway,offset_top,offset_impact,v_total,s_total
+RawStream1.mov,Raw 8,7498,8884,9366,1386,482,2.876,6115,7535,7990,1420,455,3.121,-1383,-1349,-1376,1868,1875
+RawStream2.mov,Raw 10,1990,3425,3875,1435,450,3.189,9190,10625,11085,1435,460,3.120,7200,7200,7210,1885,1895
+RawStream3.mov,Raw 12,575,2098,2547,1523,449,3.392,7590,9100,9540,1510,440,3.432,7015,7002,6993,1972,1950

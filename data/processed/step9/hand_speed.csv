@@ -1,0 +1,4 @@
+raw,clip,impact_ms,frames,hand_px_per_ms,vx,vy,led_to_head_px
+Raw 8,RawStream1,9366,5,4.481,4.463,0.397,442.9
+Raw 10,RawStream2,3875,8,5.326,5.298,0.552,442.6
+Raw 12,RawStream3,2547,6,4.778,4.76,0.409,449.1

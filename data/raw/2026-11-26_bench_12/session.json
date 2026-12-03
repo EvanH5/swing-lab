@@ -1,0 +1,18 @@
+{
+  "name": "2026-11-26_bench_12",
+  "club": "bench",
+  "clubs": [
+    "bench"
+  ],
+  "notes": "remote: Record page board identification after h (sketch 0.5.3)",
+  "source": "live",
+  "port": "/dev/cu.usbmodem101",
+  "start": "2026-11-26T15:09:34.780",
+  "end": "2026-11-26T15:09:40.934",
+  "who_am_i": null,
+  "counts": {
+    "swings": 0,
+    "static_tests": 0,
+    "tempo_found": 0
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-03T17:40:14.928 # WHO_AM_I=0x68
+2026-11-03T17:40:14.928 # swing_lab commands: h=help  n=static noise test  r=raw stream (x stops)
+2026-11-03T17:40:14.928 # Swing mode: press the button, hold still, LED solid = armed, then swing.
+2026-11-03T17:40:43.877 # Hold still...
+2026-11-03T17:40:45.873 # Not still enough (axis 1, wobble 10.5 dps). Press the button to retry.
+2026-11-03T17:40:51.638 # Hold still...
+2026-11-03T17:40:53.629 # ARMED - swing when ready.

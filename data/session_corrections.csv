@@ -1,0 +1,18 @@
+session,swing,club,notes,reason
+2026-11-08_AppproachWedge_01,,Approach Wedge,Step 6 Health Check,club typed as 'Appproach Wedge'; start static of the step 6 set's second half
+2026-11-08_ApproachWedge_01,,,Step 6 Health Check,notes left blank while logging
+2026-11-08_7iron_01,,Approach Wedge,Step 6 Health Check,logged with the 'Plug Test' launcher settings (--club 7iron); the sensor was on the approach wedge
+2026-11-08_ApproachWedge_02,,,Step 6 Health Check,notes left blank while logging; end static of the step 6 set
+2026-11-11_ApproachWedge_01,,,Step 7 Tempo face-on (filmed),notes left blank while logging; start static of the step 7 set
+2026-11-11_ApproachWedge_02,,,Step 7 Tempo face-on (filmed),notes left blank while logging
+2026-11-11_ApproachWedge_03,,,Step 7 Tempo face-on (filmed),notes left blank while logging
+2026-11-11_ApproachWedge_04,,,Step 7 Tempo face-on (filmed),notes left blank while logging; end static of the step 7 set
+2026-11-12_ApproachWedge_01,,,Step 7 daylight face-on (filmed),notes left blank while logging
+2026-11-12_ApproachWedge_02,,,Step 7 daylight face-on (filmed),notes left blank while logging
+2026-11-12_ApproachWedge_03,,,Step 7 daylight face-on (filmed),notes left blank; report cut off by a USB drop (summary recovered in data/processed/recovered/)
+2026-11-12_ApproachWedge_04,,,Step 7 daylight (no swing),arming rejected (not still enough)
+2026-11-12_ApproachWedge_05,,,Step 7 daylight (no swing),board restarted; no swing
+2026-11-12_ApproachWedge_06,,,Step 7 daylight (no swing),board restarted; no swing
+2026-11-12_ApproachWedge_07,,,Step 7 daylight (no swing),armed; no swing logged
+2026-11-12_ApproachWedge_08,,,Step 7 daylight (not filmed),notes left blank while logging
+2026-11-12_Approach_01,,Approach Wedge,Raw stream test via the session logger,club typed as 'Approach'

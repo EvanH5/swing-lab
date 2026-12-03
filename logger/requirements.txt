@@ -1,0 +1,2 @@
+pyserial>=3.5
+bleak>=1.0   # ble_logger.py only (swing_lab_v2 over Bluetooth)
