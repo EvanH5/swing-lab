@@ -678,8 +678,10 @@ def api_videos(q):
         sd = st.stdev(e_r) if len(e_r) > 1 else 0.0
         score.append({"thr": thr, "n": len(e_r), "ratio_mean": st.mean(e_r), "ratio_sd": sd,
                       "ratio_max": max(map(abs, e_r)), "back_mean": st.mean(e_b), "back_max": max(map(abs, e_b)),
-                      "ratio_ok": abs(st.mean(e_r)) <= GOAL["ratio"][0] and max(map(abs, e_r)) <= GOAL["ratio"][1],
-                      "back_ok": abs(st.mean(e_b)) <= GOAL["back"][0] and max(map(abs, e_b)) <= GOAL["back"][1]})
+                      "ratio_mae": st.mean(map(abs, e_r)), "back_mae": st.mean(map(abs, e_b)),
+                      # average goal judged on the mean absolute error, so errors of opposite sign can't cancel
+                      "ratio_ok": st.mean(map(abs, e_r)) <= GOAL["ratio"][0] and max(map(abs, e_r)) <= GOAL["ratio"][1],
+                      "back_ok": st.mean(map(abs, e_b)) <= GOAL["back"][0] and max(map(abs, e_b)) <= GOAL["back"][1]})
     return {"videos": rows, "thresholds": score, "goals": GOAL}
 
 

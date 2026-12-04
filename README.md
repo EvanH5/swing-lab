@@ -67,6 +67,7 @@ pick taken from the videos is in `data/video/`).
 | [`firmware/swing_lab_v2/test/`](firmware/swing_lab_v2/test/) | Software and replay tests of the v2 firmware | Any computer with a C++ compiler and Python 3 |
 | [`analysis/`](analysis/) | Python scripts behind the notebook's results | Python 3 |
 | [`data/`](data/) | `raw/`: every logged session as recorded; `video/`: frame picks; `processed/`: results | — |
+| [`tools/`](tools/) | `session_corrections.py`: applies the label fixes in `data/session_corrections.csv`; used by the website and analysis scripts | Python 3 |
 | [`docs/images/`](docs/images/) | Photos of the prototypes and diagrams used below | — |
 
 ## Photos and diagrams

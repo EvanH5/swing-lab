@@ -32,8 +32,8 @@ python3 web/server.py                        # opens http://127.0.0.1:8765
 - **Record** over USB or Bluetooth, raw 1 kHz captures, still tests and the sensor self-test.
 - **Video vs sensor:** each filmed swing scored against the project's measurable goals
   (tempo ratio ±4% average / ±8% every swing; backswing and downswing ±10 / ±25 ms).
-  Note: this page currently checks the average goal against the *signed* average error, while the
-  engineering notebook judges it by the mean absolute error, which is stricter.
+  The average goal is judged on the mean absolute error (the signed average is shown beside it as the bias),
+  the same rule the engineering notebook uses.
 - **Import video:** 240 fps iPhone clips matched to their swing by filming time.
 - **Sensor health:** gyro and accel headroom against full scale, clipping, bus failures, FIFO overruns,
   sensor restarts, battery.

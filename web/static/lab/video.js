@@ -64,7 +64,7 @@ async function autoValidationCard() {
     pb.el, err);
   const cmp = rows.filter((r) => r.err_hand);
   if (!cmp.length) { card.append(h("div", { class: "empty" }, "No automatic picks yet.")); return card; }
-  const stat = (vals) => { const a = vals.filter(isNum); return a.length ? { mean: mean(a), med: median(a.map(Math.abs)), max: Math.max(...a.map(Math.abs)), n: a.length } : null; };
+  const stat = (vals) => { const a = vals.filter(isNum); return a.length ? { mean: mean(a), mae: mean(a.map(Math.abs)), med: median(a.map(Math.abs)), max: Math.max(...a.map(Math.abs)), n: a.length } : null; };
   const lim = { takeaway: g.back[1], top: g.back[1], impact: g.back[1], back: g.back[1], down: (g.down || g.back)[1], ratio_pct: g.ratio[1] };
   const sRow = (label, key, fmt, unit) => {
     const x = stat(cmp.map((r) => r.err_hand[key]));
@@ -84,12 +84,13 @@ async function autoValidationCard() {
     const vsHand = (r) => ({ back: r.sensor.back - r.hand.back, down: r.sensor.down - r.hand.down, ratio_pct: (r.sensor.ratio / r.hand.ratio - 1) * 100 });
     const goalRow = (label, key, goal, fmt, unit) => {
       const a = stat(both.map((r) => r.err_sensor[key])), b = stat(both.map((r) => vsHand(r)[key]));
-      const ok = (x) => Math.abs(x.mean) <= goal[0] && x.max <= goal[1];
-      const cell = (x) => h("td", { class: "r" }, h("span", { class: "tag " + (ok(x) ? "good" : "bad") }, `${fmt(x.mean)}${unit} / ${fmt(x.max).replace(/^\+/, "")}${unit}`));
+      // the average goal is judged on the mean absolute error (errors of opposite sign can't cancel)
+      const ok = (x) => x.mae <= goal[0] && x.max <= goal[1];
+      const cell = (x) => h("td", { class: "r" }, h("span", { class: "tag " + (ok(x) ? "good" : "bad") }, `${fmt(x.mae).replace(/^\+/, "")}${unit} / ${fmt(x.max).replace(/^\+/, "")}${unit}`));
       return h("tr", null, h("td", null, label), h("td", { class: "r muted" }, `±${goal[0]}${unit} / ±${goal[1]}${unit}`), cell(a), cell(b));
     };
     card.append(h("div", { class: "tbl-wrap", style: "margin-top:12px" }, h("table", null,
-      h("thead", null, h("tr", null, h("th", null, `Sensor error (${both.length} clips), average / largest`), h("th", { class: "r" }, "Goal"),
+      h("thead", null, h("tr", null, h("th", null, `Sensor error (${both.length} clips), mean absolute / largest`), h("th", { class: "r" }, "Goal"),
         h("th", { class: "r" }, "vs automatic picks"), h("th", { class: "r" }, "vs hand picks"))),
       h("tbody", null,
         goalRow("Tempo ratio", "ratio_pct", g.ratio, sg1, " %"),
@@ -145,10 +146,11 @@ async function pageVideo(main) {
     const sumRow = (label, key, goal, fmt, unit, one = false) => {
       const e = (one ? scored.filter((v) => v.sketch_1ms) : scored).map((v) => errs(v, one ? v.sketch_1ms : v.sketch)[key]).filter(isNum);
       if (!e.length) return h("tr", null, h("td", null, label), h("td", { class: "r", colspan: 4 }, "–"));
-      const m = mean(e), mx = Math.max(...e.map(Math.abs));
-      const ok = Math.abs(m) <= goal[0] && mx <= goal[1];
+      // average goal judged on the mean absolute error; the signed average is shown beside it as the bias
+      const m = mean(e), mae = mean(e.map(Math.abs)), mx = Math.max(...e.map(Math.abs));
+      const ok = mae <= goal[0] && mx <= goal[1];
       return h("tr", null, h("td", null, label), h("td", { class: "r" }, `±${goal[0]}${unit} / ±${goal[1]}${unit}`),
-        h("td", { class: "r" }, h("span", { class: "tag " + (Math.abs(m) <= goal[0] ? "good" : "bad") }, fmt(m) + unit)),
+        h("td", { class: "r" }, h("span", { class: "tag " + (mae <= goal[0] ? "good" : "bad") }, fmt(mae).replace(/^\+/, "") + unit), h("span", { class: "muted small" }, ` (signed ${fmt(m)}${unit})`)),
         h("td", { class: "r" }, h("span", { class: "tag " + (mx <= goal[1] ? "good" : "bad") }, fmt(mx).replace(/^\+/, "") + unit)),
         h("td", null, h("span", { class: "tag " + (ok ? "good" : "bad") }, ok ? "met" : "not met")));
     };
@@ -157,7 +159,7 @@ async function pageVideo(main) {
         h("span", { class: "muted small" }, `${scored.length} face-on swing${scored.length === 1 ? "" : "s"} with frames picked by hand`)),
       h("div", { class: "tbl-wrap" }, h("table", null,
         h("thead", null, h("tr", null, h("th", null, "Measurement"), h("th", { class: "r" }, "Goal (average / every swing)"),
-          h("th", { class: "r" }, "Average error"), h("th", { class: "r" }, "Largest error"), h("th", null, "Result"))),
+          h("th", { class: "r" }, "Mean absolute error (signed)"), h("th", { class: "r" }, "Largest error"), h("th", null, "Result"))),
         h("tbody", null,
           sumRow("Tempo ratio", "ratio", g.ratio, sg1, " %"),
           sumRow("Backswing time", "back", g.back, sg0, " ms"),
@@ -217,7 +219,7 @@ async function pageVideo(main) {
   }
 
   if (d.thresholds.length) main.append(fold("Takeaway threshold vs video", "which takeaway rule matches the video best", () => {
-    const card = h("div", null, h("p", { class: "muted small", style: "margin:0 0 8px" }, `Goals: ratio mean error ≤ ${g.ratio[0]} %, every swing ≤ ${g.ratio[1]} %; backswing mean ≤ ${g.back[0]} ms, every swing ≤ ${g.back[1]} ms.`));
+    const card = h("div", null, h("p", { class: "muted small", style: "margin:0 0 8px" }, `Goals: ratio mean absolute error ≤ ${g.ratio[0]} %, every swing ≤ ${g.ratio[1]} %; backswing mean absolute error ≤ ${g.back[0]} ms, every swing ≤ ${g.back[1]} ms.`));
     // bar chart of ratio mean error per threshold with ±sd whisker and goal band
     const W = 640, H = 200, M = { l: 48, r: 14, t: 14, b: 34 };
     const th = d.thresholds;

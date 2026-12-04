@@ -91,14 +91,16 @@ def is_v2(r):
 
 
 def score(label, errs, goal, unit, key=None):
-    """errs: [(swing label, error)] -> summary dict (mean of the errors, largest |error|)."""
+    """errs: [(swing label, error)] -> summary dict (signed mean, mean absolute error, largest |error|).
+    The average goal is judged on the mean absolute error, so errors of opposite sign can't cancel."""
     e = [x for _, x in errs if x is not None]
     if not e:
         return {"measurement": label, "n": 0, "key": key}
     mean = statistics.mean(e)
     worst = max(abs(x) for x in e)
-    return {"measurement": label, "n": len(e), "mean": mean, "worst": worst, "goal_mean": goal[0], "goal_all": goal[1],
-            "unit": unit, "mean_ok": abs(mean) <= goal[0], "all_ok": worst <= goal[1], "key": key,
+    mae = statistics.mean(abs(x) for x in e)
+    return {"measurement": label, "n": len(e), "mean": mean, "mae": mae, "worst": worst, "goal_mean": goal[0], "goal_all": goal[1],
+            "unit": unit, "mean_ok": mae <= goal[0], "all_ok": worst <= goal[1], "key": key,
             "within_all": sum(1 for x in e if abs(x) <= goal[1])}
 
 
@@ -112,7 +114,7 @@ def report(kind, name, rows, summaries, min_swings, notes=()):
             w.writeheader()
             w.writerows(rows)
     print(f"\n{kind}: {name}  ({len(rows)} swing(s); per swing: {out if rows else '-'})")
-    print(f"{'measurement':38s} {'n':>3s} {'mean err':>10s} {'largest':>9s}   goal (avg / all)   result")
+    print(f"{'measurement':38s} {'n':>3s} {'mean |err|':>10s} {'signed':>9s} {'largest':>9s}   goal (avg / all)   result")
     checked = []
     for s in summaries:
         if not s["n"]:
@@ -121,7 +123,7 @@ def report(kind, name, rows, summaries, min_swings, notes=()):
         u = s["unit"]
         ok = s["mean_ok"] and s["all_ok"]
         res = "met" if ok else ("average met, not every swing" if s["mean_ok"] else "not met")
-        print(f"{s['measurement']:38s} {s['n']:3d} {s['mean']:+9.2f}{u:1s} {s['worst']:8.2f}{u:1s}   "
+        print(f"{s['measurement']:38s} {s['n']:3d} {s['mae']:9.2f}{u:1s} {s['mean']:+8.2f}{u:1s} {s['worst']:8.2f}{u:1s}   "
               f"±{s['goal_mean']:g} / ±{s['goal_all']:g} {u:2s}      {res} ({s['within_all']}/{s['n']} within ±{s['goal_all']:g})")
         if ok and s.get("key") and s["n"] >= min_swings:
             checked.append(s["key"])
