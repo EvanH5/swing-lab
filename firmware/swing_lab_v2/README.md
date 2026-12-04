@@ -1,14 +1,23 @@
 # swing_lab_v2 (prototype v2.0 firmware)
 
 Firmware for the club's own electronics: a **Seeed XIAO nRF52840** with an **ST LSM6DSV320X**
-(STEVAL-MKI251A adapter) on **SPI at 8 MHz**, a 150 mAh LiPo, a button up the shaft (D0) and a
-3 mm RGB status LED on the head (D4/D5/D6). Version **0.5.9**.
+(STEVAL-MKI251A adapter) on **SPI at 8 MHz**, a button (D0) and a 3 mm RGB status LED (D4/D5/D6); a 150 mAh
+LiPo is planned. Version **0.5.9**, the version loaded on the physical bench board. This is the v2.0 firmware;
+the v1 proof-of-concept sketch for the Arduino Uno is in [`../swing_lab/`](../swing_lab/).
 
-**Status: bench testing.** This firmware runs on a breadboard version of the board, powered over USB. The
-battery is not wired yet, the board is not in a club head yet, and the club-angle and speed measurements have
-only been tested on simulated swings and hand swings of the breadboard, not real golf swings. Bench tests done
-so far: bring-up, sensor self-test, static tests, calibration, gyro check, button and LED, hand swings and
-Bluetooth. Still to do: power cut during a save, battery, sleep current, then the build into a club.
+**Status: physical bench prototype.** This firmware runs on a breadboard version of the board, powered only
+over USB. The battery is not connected, the board is not in a club head, and there has been no integrated swing
+testing on a club. The club-angle and speed measurements have only been software-tested on simulated swings.
+
+- **Bench tests done (physical board, 0.3.x to 0.5.9):** bring-up, sensor self-test, still tests, calibration,
+  gyro two-turn check, button and LED, the swing loop with a synthetic swing (`S`) and hand swings of the
+  breadboard, sensor-reset recovery, and Bluetooth transfer of stored swings to a Mac.
+- **Loaded but not bench-tested yet:** deep sleep and button wake (bench test 13).
+- **Not tested yet:** swings kept after a real power cut (bench test 10), battery reading and charging (bench
+  test 12), recording from the website over Bluetooth (rest of bench test 14), Bluetooth to a phone.
+- **Software tests:** see [`test/`](test/). Fault testing of the next version (0.6.0) found that a power cut at
+  the wrong moment can make a 0.5.9 swing disappear without being counted, and that a sensor restart shifts the
+  times after it; 0.6.0 fixes both but is not on the board yet.
 
 ## What the board does
 1. **Arm.** Button press (or Bluetooth ARM, or `a` over USB) → "hold still" for 1.5 s + a 0.5 s
@@ -26,10 +35,10 @@ Bluetooth. Still to do: power cut during a save, battery, sleep current, then th
    are corrected with the sensor's `INTERNAL_FREQ_FINE` and checked against the board's crystal for
    every swing (`v2_clock_check_ppm`). The stored accelerometer calibration is applied.
 5. **Store and send.** The trimmed swing (1 s before takeaway to 300 ms after the peak, every channel)
-   is written to the 2 MB QSPI flash as a record in a circular log (about 15 swings, power-cut safe,
-   kept until the Mac or phone acknowledges it), printed over USB, and sent over Bluetooth in chunks
+   is written to the 2 MB QSPI flash as a record in a circular log (about 15 swings, each marked complete
+   only once fully written, kept until the Mac or phone acknowledges it), printed over USB, and sent over Bluetooth in chunks
    sized to the connection's MTU (about 28 KB/s).
-6. **Sleep.** No power switch: the board goes into nRF52840 System OFF after 10 min idle on battery,
+6. **Sleep** (loaded, not bench-tested yet). No power switch: the board goes into nRF52840 System OFF after 10 min idle on battery,
    when the Mac/phone program closes, 2 min after its connection is lost, or on an empty battery;
    never on USB power or mid-swing. The button wakes it.
 
@@ -56,8 +65,11 @@ Service `6a4e0001-8f3b-4c2a-9d7e-5b1c2f3a4d50` (advertises as *GPP Club*): Info,
 and Data characteristics. Commands: list, get, resend, ack, set time, settings, arm, cancel,
 erase, sleep. Clients: `logger/ble_logger.py` (Mac) and the Swing Lab app.
 
-## Build
+## Build, upload and test
 ```sh
+# one time: add the Seeed nRF52 board core to arduino-cli, then
 arduino-cli compile --fqbn Seeeduino:nrf52:xiaonRF52840 firmware/swing_lab_v2
+arduino-cli upload -p <port> --fqbn Seeeduino:nrf52:xiaonRF52840 firmware/swing_lab_v2   # needs the board
+make -C firmware/swing_lab_v2/test test                                                    # no board needed
 ```
 About 207 KB flash and 188 KB RAM (of which 135 KB is the capture ring).

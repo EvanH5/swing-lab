@@ -4,9 +4,15 @@ A local website for recording, replaying and checking swings from the club. Pyth
 library server (`server.py`, bound to 127.0.0.1) plus a plain JavaScript front end (`static/`,
 no frameworks; three.js is bundled for the 3D replay). Works offline.
 
-**Status:** working with the first prototype (all recorded sessions) and with the v2.0 bench board over USB
-and Bluetooth. The live video and phone pages have not been tried with a real iPhone yet, and the v2
-measurements are shown as estimates until they are checked against a radar and launch monitor.
+**Status:**
+- **v1:** used to record the v1 sessions on the club (physical tests) and replays every recorded session.
+- **v2.0 bench board over USB:** recorded the board and showed its swings (bench test).
+- **v2.0 over Bluetooth from the website:** not tested yet with the real board. (Bluetooth transfer from the
+  board to the Mac has been bench-tested with `logger/ble_logger.py` on its own.)
+- **Live video and phone pages:** not tried with a real iPhone yet.
+- **v2 measurements** are shown as estimates; they have only been tested on simulated swings and are not checked
+  against a radar or launch monitor.
+- **Automatic video picks:** compared with hand picks on 18 v1 clips (video comparison).
 
 ```sh
 pip3 install -r ../logger/requirements.txt   # pyserial (USB), bleak (Bluetooth)
@@ -25,7 +31,9 @@ python3 web/server.py                        # opens http://127.0.0.1:8765
 **Lab** (for testing the sensor)
 - **Record** over USB or Bluetooth, raw 1 kHz captures, still tests and the sensor self-test.
 - **Video vs sensor:** each filmed swing scored against the project's measurable goals
-  (tempo ratio ±4 % average / ±8 % every swing; backswing and downswing ±10 / ±25 ms).
+  (tempo ratio ±4% average / ±8% every swing; backswing and downswing ±10 / ±25 ms).
+  Note: this page currently checks the average goal against the *signed* average error, while the
+  engineering notebook judges it by the mean absolute error, which is stricter.
 - **Import video:** 240 fps iPhone clips matched to their swing by filming time.
 - **Sensor health:** gyro and accel headroom against full scale, clipping, bus failures, FIFO overruns,
   sensor restarts, battery.
@@ -35,8 +43,8 @@ Runs in the browser. A coarse pass gives an image-motion curve; the sensor's rat
 it to find where the swing is; then dense passes find **impact** (the clubhead sweeping through its
 address spot), **takeaway** (the clubhead end leaving its address position) and **top** (the slowest
 stretch above the hands) from the video alone. Real time comes from each frame's timestamp, so clips
-that drop frames stay in time. Checked against 18 hand-picked clips: impact within 4 ms (median),
-tempo ratio within 4 % (median).
+that drop frames stay in time. Compared with 18 hand-picked v1 clips: impact within 4 ms (median),
+tempo ratio within 4.1% (median), 8.6% at worst.
 
 ## Live video and the phone
 - One clip per swing from any camera on the Mac, started by the club's "hold still" line and

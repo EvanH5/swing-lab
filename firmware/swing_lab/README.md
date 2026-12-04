@@ -1,6 +1,10 @@
 # swing_lab
 
-The data-collection sketch for the Uno R3 + GY-521. Talks to the MPU-6050 registers directly (no libraries). Open `swing_lab.ino` in the Arduino IDE; it must stay in a folder named `swing_lab`.
+The v1 data-collection sketch for the Uno R3 + GY-521 (the v2.0 firmware is in [`../swing_lab_v2/`](../swing_lab_v2/)).
+
+**Status: completed proof of concept.** Used on the club, tethered to a laptop over USB, for data collection, calibration, swing tests, tempo analysis and comparison against video (prototype versions v1.0 to v1.2). It is not a complete swing measurement product: no battery, no wireless link, no enclosure. Needs the v1 hardware to run.
+
+ Talks to the MPU-6050 registers directly (no libraries). Open `swing_lab.ino` in the Arduino IDE; it must stay in a folder named `swing_lab`.
 
 **Modes:** swing mode (default), static test (`n`), raw 1 kHz stream (`r`).
 

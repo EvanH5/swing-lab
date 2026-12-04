@@ -2,8 +2,10 @@
 
 Flutter app for the v2 club.
 
-**Status: early.** The app's Bluetooth protocol and screens are tested on a Mac against a simulated club
-(`firmware/swing_lab_v2/test/board_sim.cpp`). It has not been run on a real phone or with the real club yet. One Dart code base for the screens, the club's Bluetooth protocol and
+**Status: early (software tests only).** The app's Bluetooth protocol and screens are tested on a Mac against a
+simulated club (`firmware/swing_lab_v2/test/board_sim.cpp`). It has not been run on a real phone, and the
+board-to-phone workflow with the physical v2.0 board has not been tested. The features below describe what the
+app is designed to do. One Dart code base for the screens, the club's Bluetooth protocol and
 storage; native code only where a cross-platform plugin would be worse on the iPhone.
 
 ## What it does
